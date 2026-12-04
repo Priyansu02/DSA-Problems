@@ -12,14 +12,16 @@ class Solution {
         return true;
     }
 
-    public void dfs(List<Integer>keys, int room, List<List<Integer>>rooms,boolean visited[]){
-        visited[room]=true;
+    public void dfs(List<Integer>keys, int room, List<List<Integer>>rooms,boolean vis[]){
+       vis[room]= true;
 
-        for(Integer i:keys){
-            if(!visited[i]){
-                dfs(rooms.get(i),i,rooms,visited);
-            }
+       for(Integer i: keys){
+        if(!vis[i]){
+
+        
+        dfs(rooms.get(i),i,rooms,vis);
         }
+       }
     }
 
 }
